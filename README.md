@@ -8,7 +8,7 @@ USOD10K is a publicly available third-party dataset for underwater salient objec
 
 https://github.com/Underwater-Robotic-Lab/USOD10K
 
-Please refer to the original project page for dataset download links, copyright information, license terms, and usage restrictions. According to the original project page, the dataset is provided for academic research only and is not intended for commercial use.
+Please refer to the original project page for dataset download links, copyright information, license terms, and usage restrictions. 
 
 ## Dataset Organization
 
